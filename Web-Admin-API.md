@@ -2,14 +2,18 @@ The api consist of three simple requests and provides basic authentication. Avai
 
 Specifically these commands are:
 ## [POST]Login 
-<http://website.url>/api/login
+`<http://website.url>/api/login`
+
 parameters: email, password
 
 ## [GET]Logout
-<http://website.url>/api/logout
+`<http://website.url>/api/logout`
+
 
 ##[POST] Add product
-<http://website.url>/api/login
+`<http://website.url>/api/login`
+
 Examlpe JSON body:
 { "barcode" : 4785125423659, "contains-oil" : false }
+
 If added product already exists, it's edited instead
