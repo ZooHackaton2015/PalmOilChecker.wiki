@@ -10,8 +10,8 @@ parameters: email, password
 `<http://website.url>/api/logout`
 
 
-##[POST] Add product
-`<http://website.url>/api/login`
+##[POST] Set product
+`<http://website.url>/api/barcode`
 
 Examlpe JSON body:
 { "barcode" : 4785125423659, "contains-oil" : false }
