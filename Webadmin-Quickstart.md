@@ -1,4 +1,3 @@
-# WebAdmin Quick Start
 ## Platform setup
 After checking out, it's necessary to execute `composer install` in the .../WebAdmin web root folder
 ( if composer is missing, see https://getcomposer.org/download/ )
